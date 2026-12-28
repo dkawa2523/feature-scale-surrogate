@@ -1,0 +1,3 @@
+reference/** -text
+reference/out/*.csv -diff
+*.npz binary
